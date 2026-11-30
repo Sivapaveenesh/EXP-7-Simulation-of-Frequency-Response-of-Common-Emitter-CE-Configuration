@@ -15,10 +15,16 @@ Circuit Diagram
 
 
 
+<img width="797" height="361" alt="WhatsApp Image 2026-11-26 at 5 51 53 PM" src="https://github.com/user-attachments/assets/b73646b6-bbb3-4165-be2b-d91c0b08071b" />
+
+
 
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+
+
+<img width="1600" height="317" alt="WhatsApp Image 2026-11-26 at 5 51 30 PM" src="https://github.com/user-attachments/assets/afc80e52-feb8-4342-8eaa-00a85d7cd6ff" />
 
 
 
