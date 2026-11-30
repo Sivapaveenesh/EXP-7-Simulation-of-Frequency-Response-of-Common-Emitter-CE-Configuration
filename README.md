@@ -13,12 +13,15 @@ Procedure
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
 
+<img width="797" height="361" alt="WhatsApp Image 2026-11-26 at 5 51 53 PM" src="https://github.com/user-attachments/assets/b442f44d-3193-4f7f-a9e6-a3ac597135b4" />
 
 
 
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+
+<img width="1600" height="317" alt="WhatsApp Image 2026-11-26 at 5 51 30 PM" src="https://github.com/user-attachments/assets/3e8b6843-5d0e-49cd-8834-055fd9a98f7c" />
 
 
 
